@@ -1,0 +1,11 @@
+messages:
+  hello: "Siema graczu!"
+settings:
+  enabled: true
+  combat_time: 60
+limits:
+  enchanted_g_apple_limit: 1
+  golden_a_limit: 16
+  perle_limit: 8
+  cobweb_limit: 16
+  totems_limit: 3

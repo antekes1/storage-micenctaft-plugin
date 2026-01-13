@@ -1,0 +1,22 @@
+name: schowek
+version: '1.0-SNAPSHOT'
+main: my.antekes1.schowek.Schowek
+api-version: '1.18'
+softdepend:
+  - ProtocolLib
+
+commands:
+  testcommand:
+    description: A test command to test plugin
+    usage: /test
+    aliases:
+      - test
+  schowek:
+    description: schowek command
+    usage: /schowek
+    aliases:
+      - s
+
+permissions:
+  schowek.use:
+    default: true
